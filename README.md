@@ -1,11 +1,19 @@
-# Norn für Windows
+# Norn für Windows und Linux
 
-Projekte und Aufgaben mit Norn unter Windows verwalten.
+Projekte und Aufgaben im lokalen Browser verwalten. Die Planung funktioniert ohne Anmeldung.
 
-[Downloads und Versionshinweise](https://github.com/Fops89/Norn-Windows/releases)
+[Downloads und Versionshinweise](https://github.com/Fops89/Norn-Downloads/releases)
 
-Die Downloads sind für Windows x64 gedacht. Prüfe vor dem Start die SHA-256-Prüfsumme der heruntergeladenen ZIP mit der Prüfsumme der jeweiligen Version.
+Beide Pakete sind für x86-64-Prozessoren gedacht. Vergleiche die SHA-256-Prüfsumme mit den Angaben bei der jeweiligen Version.
+
+## Windows
 
 ```powershell
 Get-FileHash .\Norn-Windows-x64.zip -Algorithm SHA256
+```
+
+## Linux
+
+```sh
+sha256sum Norn-Linux-x64.tar.gz
 ```
